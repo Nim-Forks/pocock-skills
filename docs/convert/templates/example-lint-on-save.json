@@ -1,0 +1,14 @@
+{
+  "name": "Lint on Save",
+  "version": "1.0.0",
+  "description": "Run ESLint on TypeScript files when saved. Catches style issues immediately.",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["**/*.ts", "**/*.tsx"]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm run lint -- --fix",
+    "timeout": 30000
+  }
+}

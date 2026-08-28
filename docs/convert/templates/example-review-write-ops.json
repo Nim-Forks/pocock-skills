@@ -1,0 +1,13 @@
+{
+  "name": "Review Write Operations",
+  "version": "1.0.0",
+  "description": "Ask for approval before executing write operations (file creation, modification). Prevents accidental changes.",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": ["write"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review this write operation and confirm it's safe. Check: file path, content changes, potential side effects."
+  }
+}

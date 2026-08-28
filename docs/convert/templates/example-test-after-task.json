@@ -1,0 +1,13 @@
+{
+  "name": "Run Tests After Task",
+  "version": "1.0.0",
+  "description": "Run test suite after a task is marked complete. Ensures implementation passes all tests.",
+  "when": {
+    "type": "postTaskExecution"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm run test -- --run",
+    "timeout": 60000
+  }
+}
